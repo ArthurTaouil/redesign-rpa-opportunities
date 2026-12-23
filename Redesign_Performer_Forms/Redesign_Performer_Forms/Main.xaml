@@ -106,7 +106,7 @@
       <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1281,6883" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1288,7058" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="ui:QueueItem" Name="TransactionItem" />
     </Sequence.Variables>
@@ -115,46 +115,46 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="668,6860" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="668,7035" sap2010:WorkflowViewState.IdRef="TryCatch_2">
       <TryCatch.Try>
-        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="666,6477" sap2010:WorkflowViewState.IdRef="Sequence_21">
+        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="666,6652" sap2010:WorkflowViewState.IdRef="Sequence_21">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" Condition="[TransactionItem IsNot Nothing]" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="632,5912" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1">
+          <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" Condition="[TransactionItem IsNot Nothing]" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="632,6087" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1">
             <ui:InterruptibleDoWhile.Body>
-              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="630,5781" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="630,5956" sap2010:WorkflowViewState.IdRef="Sequence_3">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <ui:GetQueueItem ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" TransactionItem="{x:Null}" DisplayName="Get Transaction Item" FilterStrategy="StartsWith" FolderPath="arthurtaouil@icloud.com's workspace" sap:VirtualizedContainerService.HintSize="596,176" sap2010:WorkflowViewState.IdRef="GetQueueItem_2" QueueType="Opportunities_Queue" />
-                <If Condition="[TransactionItem IsNot Nothing]" sap:VirtualizedContainerService.HintSize="596,5545" sap2010:WorkflowViewState.IdRef="If_1">
+                <ui:GetQueueItem ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" DisplayName="Get Transaction Item" FilterStrategy="StartsWith" FolderPath="arthurtaouil@icloud.com's workspace" sap:VirtualizedContainerService.HintSize="596,176" sap2010:WorkflowViewState.IdRef="GetQueueItem_2" QueueType="Opportunities_Queue" TransactionItem="[TransactionItem]" />
+                <If Condition="[TransactionItem IsNot Nothing]" sap:VirtualizedContainerService.HintSize="596,5720" sap2010:WorkflowViewState.IdRef="If_1">
                   <If.Then>
-                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="594,5391" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="594,5566" sap2010:WorkflowViewState.IdRef="Sequence_4">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <If Condition="[TransactionItem.SpecificContent(&quot;Country&quot;).ToString.Trim.ToUpper = &quot;USA&quot; OrElse TransactionItem.SpecificContent(&quot;Country&quot;).ToString.Trim.ToUpper = &quot;GERMANY&quot;]" sap:VirtualizedContainerService.HintSize="560,5331" sap2010:WorkflowViewState.IdRef="If_2">
+                      <If Condition="[TransactionItem.SpecificContent(&quot;Country&quot;).ToString.Trim.ToUpper = &quot;USA&quot; OrElse TransactionItem.SpecificContent(&quot;Country&quot;).ToString.Trim.ToUpper = &quot;GERMANY&quot;]" sap:VirtualizedContainerService.HintSize="560,5506" sap2010:WorkflowViewState.IdRef="If_2">
                         <If.Then>
-                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="558,4943" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="558,5118" sap2010:WorkflowViewState.IdRef="Sequence_6">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Exercício DEV - UIPATH" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,4883" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="05328b35-fcb2-45a4-91e6-5ca216dfcf7f" Version="V2">
+                            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Exercício DEV - UIPATH" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,5058" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="05328b35-fcb2-45a4-91e6-5ca216dfcf7f" Version="V2">
                               <uix:NApplicationCard.Body>
                                 <ActivityAction x:TypeArguments="x:Object">
                                   <ActivityAction.Argument>
                                     <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                   </ActivityAction.Argument>
-                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,4688" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,4863" sap2010:WorkflowViewState.IdRef="Sequence_7">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -406,11 +406,19 @@
                                         </uix:TargetAnchorable>
                                       </uix:NClick.Target>
                                     </uix:NClick>
-                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit another response'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,185" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="05328b35-fcb2-45a4-91e6-5ca216dfcf7f" Version="V5">
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit another response'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,194" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="05328b35-fcb2-45a4-91e6-5ca216dfcf7f" Version="V5">
                                       <uix:NClick.Target>
                                         <uix:TargetAnchorable BrowserURL="docs.google.com/forms/u/3/d/e/1FAIpQLSd9VI4hxuMz08JrYbDAcsxmGYG7F-DbJ0PoXELZuvZOuUeQUg/formResponse" ContentHash="_wOOX3XYp0yL-d5uLGRN-g" DesignTimeRectangle="162, 437, 172, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='A' /&gt;" Guid="1f910a9a-adfc-42f9-9e8e-02deaf6333c7" InformativeScreenshot="96f0dd9e9338a9cd0093afc391051fb7.jpg" Reference="le4b75Su00Wqy9hwEjbBsA/C0NZxqVpoUam1fTpKutWrg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Exercício DEV - UIPATH' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                       </uix:NClick.Target>
                                     </uix:NClick>
+                                    <ui:SetTransactionStatus ContinueOnError="{x:Null}" Reason="{x:Null}" TimeoutMS="{x:Null}" DisplayName="Set Transaction Status" ErrorType="Business" sap:VirtualizedContainerService.HintSize="488,166" sap2010:WorkflowViewState.IdRef="SetTransactionStatus_2" Status="Successful" TransactionItem="[TransactionItem]">
+                                      <ui:SetTransactionStatus.Analytics>
+                                        <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                                      </ui:SetTransactionStatus.Analytics>
+                                      <ui:SetTransactionStatus.Output>
+                                        <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                                      </ui:SetTransactionStatus.Output>
+                                    </ui:SetTransactionStatus>
                                   </Sequence>
                                 </ActivityAction>
                               </uix:NApplicationCard.Body>
@@ -455,7 +463,7 @@
               </Sequence>
             </ui:InterruptibleDoWhile.Body>
           </ui:InterruptibleDoWhile>
-          <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;&amp;quot;Ol&amp;#225;! O processamento da fila Opportunities_Queue foi conclu&amp;#237;do com sucesso e todas as oportunidades eleg&amp;#237;veis (USA e Germany) foram cadastradas o formul&amp;#225;rio.&amp;quot;&lt;/SPAN&gt;&lt;/P&gt;&quot;)]" ConnectionId="f99925d8-a0bf-4a71-9db0-d08984d607a9" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="632,505" sap2010:WorkflowViewState.IdRef="SendEmailConnections_1" Importance="Normal" InputType="HTML" SaveAsDraft="True" Subject="Conclusão - Cadastro de Oportunidades (UiPath)" To="[New String(){&quot;arthurtaouil006@gmail.com&quot;}]" UseConnectionService="True">
+          <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;Ol&amp;#225;! O processamento da fila Opportunities_Queue foi conclu&amp;#237;do com sucesso e todas as oportunidades eleg&amp;#237;veis (USA e Germany) foram cadastradas o formul&amp;#225;rio&lt;/SPAN&gt;&lt;/P&gt;&quot;)]" ConnectionId="f99925d8-a0bf-4a71-9db0-d08984d607a9" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="632,505" sap2010:WorkflowViewState.IdRef="SendEmailConnections_1" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="Conclusão - Cadastro de Oportunidades (UiPath)" To="[New String(){&quot;arthurtaouil006@gmail.com&quot;}]" UseConnectionService="True">
             <uga:SendEmailConnections.Attachments>
               <InArgument x:TypeArguments="scg:IEnumerable(upr:IResource)" />
             </uga:SendEmailConnections.Attachments>

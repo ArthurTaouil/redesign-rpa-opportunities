@@ -1,0 +1,47 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Transaction Item",
+      "activityId": "GetQueueItem_2",
+      "resource": "queue",
+      "key": "arthurtaouil@icloud.com's workspace.Opportunities_Queue",
+      "id": "queuearthurtaouil@icloud.com's workspace.Opportunities_Queuearthurtaouil@icloud.com's workspaceFalseOpportunities_QueueFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "arthurtaouil@icloud.com's workspace",
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "Opportunities_Queue",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Send Email",
+      "activityId": "SendEmailConnections_1",
+      "resource": "Connection",
+      "key": "f99925d8-a0bf-4a71-9db0-d08984d607a9",
+      "id": "Connectionf99925d8-a0bf-4a71-9db0-d08984d607a9f99925d8-a0bf-4a71-9db0-d08984d607a9False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "f99925d8-a0bf-4a71-9db0-d08984d607a9",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-gmail",
+        "UseConnectionService": "True"
+      }
+    }
+  ]
+}
