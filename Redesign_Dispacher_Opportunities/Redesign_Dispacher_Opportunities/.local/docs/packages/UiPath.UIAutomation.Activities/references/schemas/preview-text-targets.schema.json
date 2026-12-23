@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "preview-text-targets.schema.json",
+  "title": "Targets to preview text for",
+  "description": "A non-empty array with one entry per target anchorable definition whose text to extract, each naming the definition file and, optionally, how to scrape its text.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["definitionFilePath"],
+    "properties": {
+      "definitionFilePath": {
+        "description": "Absolute path of the target anchorable definition file, with forward slashes (a backslash is a JSON escape). A relative path resolves against the CLI working directory, not --project-dir.",
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "scrapingMethod": {
+        "description": "Scraping method, as the Get Text activity's ScrapingMethod property.",
+        "enum": ["Default", "TextAttribute", "Native", "Fulltext", "OCR"],
+        "default": "Default"
+      },
+      "allowFormatting": {
+        "description": "Keep the text's formatting. Only with scrapingMethod 'Native'.",
+        "type": "boolean",
+        "default": false
+      },
+      "ignoreHiddenText": {
+        "description": "Skip text that is not visible. Only with scrapingMethod 'Fulltext'.",
+        "type": "boolean",
+        "default": false
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": { "allowFormatting": { "const": true } },
+          "required": ["allowFormatting"]
+        },
+        "then": {
+          "properties": { "scrapingMethod": { "const": "Native" } },
+          "required": ["scrapingMethod"]
+        }
+      },
+      {
+        "if": {
+          "properties": { "ignoreHiddenText": { "const": true } },
+          "required": ["ignoreHiddenText"]
+        },
+        "then": {
+          "properties": { "scrapingMethod": { "const": "Fulltext" } },
+          "required": ["scrapingMethod"]
+        }
+      }
+    ]
+  },
+  "examples": [
+    [
+      {
+        "definitionFilePath": "C:/work/target.json"
+      }
+    ],
+    [
+      {
+        "definitionFilePath": "C:/work/t1.json"
+      },
+      {
+        "definitionFilePath": "C:/work/t2.json",
+        "scrapingMethod": "Fulltext",
+        "ignoreHiddenText": true
+      }
+    ]
+  ]
+}

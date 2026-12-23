@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Add Queue Item",
+      "activityId": "AddQueueItem_1",
+      "resource": "queue",
+      "key": "arthurtaouil@icloud.com's workspace.Opportunities_Queue",
+      "id": "queuearthurtaouil@icloud.com's workspace.Opportunities_Queuearthurtaouil@icloud.com's workspaceFalseOpportunities_QueueFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "arthurtaouil@icloud.com's workspace",
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "Opportunities_Queue",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

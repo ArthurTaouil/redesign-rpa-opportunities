@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "move-screens.schema.json",
+  "title": "Object Repository screens to move",
+  "description": "A non-empty array with one entry per screen, each moving an existing Object Repository screen, with its elements, to another application; the screen and its elements keep their reference IDs.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["referenceId", "parentReferenceId"],
+    "properties": {
+      "referenceId": {
+        "description": "Reference ID of the Object Repository screen to move, as printed by create-screen or get-screens.",
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "parentReferenceId": {
+        "description": "Reference ID of the application to move the screen to, as printed by create-app or get-apps.",
+        "type": "string",
+        "pattern": "\\S"
+      }
+    }
+  },
+  "examples": [
+    [
+      {
+        "referenceId": "scr-456",
+        "parentReferenceId": "app-123"
+      }
+    ]
+  ]
+}

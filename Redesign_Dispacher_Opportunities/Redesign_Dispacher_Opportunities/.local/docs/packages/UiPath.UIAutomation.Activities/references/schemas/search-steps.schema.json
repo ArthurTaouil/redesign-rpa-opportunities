@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "search-steps.schema.json",
+  "title": "Target search steps",
+  "description": "The search steps on supported commands that work with targets. Name only the targeting methods the command acts on.",
+  "type": "object",
+  "additionalProperties": false,
+  "minProperties": 1,
+  "properties": {
+    "strictSelector": {
+      "description": "Strict (full) selector. Mutually exclusive with 'fuzzySelector'.",
+      "$ref": "#/$defs/selectorMethod"
+    },
+    "fuzzySelector": {
+      "description": "Fuzzy selector. Mutually exclusive with 'strictSelector'.",
+      "$ref": "#/$defs/selectorMethod"
+    },
+    "semantic": {
+      "description": "Natural-language description of the element. Supported on the target only, never on an anchor.",
+      "$ref": "#/$defs/selectorMethod"
+    },
+    "cv": {
+      "description": "Computer Vision.",
+      "$ref": "#/$defs/cvMethod"
+    },
+    "image": {
+      "description": "Image matching.",
+      "$ref": "#/$defs/imageMethod"
+    }
+  },
+  "$defs": {
+    "selectorMethod": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "description": "The selector or description to store.",
+          "type": "string"
+        }
+      }
+    },
+    "cvMethod": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "description": "The text matched at runtime, case-sensitive, as set by searchMode. An empty string clears a seeded override.",
+          "type": "string"
+        },
+        "occurrence": {
+          "description": "1-based occurrence index used to disambiguate duplicate matches, counted top-to-bottom then left-to-right. 0 matches any.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "accuracy": {
+          "description": "OCR text matching accuracy. Raise it to require a near-exact match when similar labels collide. Ignored when searchMode is Regex.",
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "searchMode": {
+          "description": "How text is matched. Fuzzy: as written, plus close matches within accuracy. Wildcard: '*' matches any characters within one group of words and '?' exactly one, plus close matches within accuracy; a leading or trailing '*' runs to the start or end of the group. Regex: a regular expression only, an invalid one is an error. FuzzyAndRegex: a regular expression when the text is a valid one, plus close matches within accuracy. When omitted, targets whose Version is below V8 use FuzzyAndRegex and newer ones Fuzzy.",
+          "type": "string",
+          "enum": ["Fuzzy", "Wildcard", "Regex", "FuzzyAndRegex"]
+        }
+      }
+    },
+    "imageMethod": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "occurrence": {
+          "description": "1-based occurrence index used to disambiguate duplicate matches, counted top-to-bottom then left-to-right. 0 matches any.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "accuracy": {
+          "description": "Image matching accuracy.",
+          "type": "number",
+          "minimum": 0.4,
+          "maximum": 1
+        }
+      },
+      "description": "Image matching requires a Windows project - the method is unavailable in cross-platform projects - and is supported on selector and image-based targets only, for activities that can search by image."
+    }
+  }
+}
