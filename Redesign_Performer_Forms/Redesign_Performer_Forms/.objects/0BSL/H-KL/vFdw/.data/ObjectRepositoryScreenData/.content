@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="5L7-at555U-GBUmsoH75WQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1048" BrowserType="Edge" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGwSURBVDhPrZNNLwNRFIbvxr/gR/Qf2Nj4qCYaFB2kNSxIOqMITWgkrIn6WEg0JBZWEglloxZ2LBoSGzuLSusjtKaTlvu6Z+Yqk7YW4k3evHPuOc/JzWSG/atUFXW6Dlc4hMZqph7NyHGnwhraxnWeFcZv1jWeEYtaJWZrcgz1omFWA2r4VSxpkDhjuv4Rpcb2Ngfp5ATWYHyL4/gYZR8dcszN2kuIkThj4iBBhzRESqXsBZcXwO2t0+tr5VskJC4WhOClw4kwx2qMIzJTHqptwUjclqbzpL7AoS0DoRVAi1Um9bRFuj4/k9i3OpvuksMzBkaX3jEa+6j0irDo0UxX092pxGz1tqa9PS1p+N1pzE89ItBxD6rLbv7xLGtiJM6Y4nmI+9uz2N3KWy/xPGmC6sN9AzdXRdxcl6y8ThUxPfYEv+cBfe3ZDYkzNuB9jgpjc/XNWpA4MEH1zqaB/b2CwxHtxeoRI3HGBruNhkB3zgz48hAJK30yq9RBXy4X7DXqJW5rqN90q0ohoyomVH8BVioyHXUhM6SYzk/5S/SjjASKrpFgqbGqRa/mz/Q3MfYJgdryLYrfTn0AAAAASUVORK5CYII=" Selector="&lt;html app='msedge.exe' title='Exercício DEV - UIPATH' /&gt;" Url="https://docs.google.com/forms/d/1NaySFBbJYYxCE4IAIqwobRXmq0efcdlcgsIjTrn2Jhs/viewform?edit_requested=true&amp;pli=1" Version="V3">
+      <TargetApp.SapInfo>
+        <SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+      </TargetApp.SapInfo>
+      <imageRef attrName="InformativeScreenshot" originalValue="8d0432848f7c78ebfd06a05c50f28c09.jpg" xmlns="">0PMmpom2Tu0CTi66oF5pJ5g</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">DebuggerApi</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

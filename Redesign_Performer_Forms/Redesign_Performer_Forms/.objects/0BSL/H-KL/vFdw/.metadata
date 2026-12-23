@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Exercício DEV - UIPATH",
+  "Type": "Screen",
+  "Id": "vFdw4jpY7UKWYEzanJwL7Q",
+  "Reference": "le4b75Su00Wqy9hwEjbBsA/vFdw4jpY7UKWYEzanJwL7Q",
+  "ParentRef": "le4b75Su00Wqy9hwEjbBsA/H-KL6-2VxUGZR2RBWyDU5g",
+  "Created": "2026-12-23T19:06:28.2490937Z",
+  "Updated": "2026-12-23T19:06:28.2490937Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

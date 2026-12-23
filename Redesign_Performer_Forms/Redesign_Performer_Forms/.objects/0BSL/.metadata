@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Exercício DEV - UIPATH",
+  "Type": "App",
+  "Id": "0BSL1kGavkO0D8MuH0B_LA",
+  "Reference": "le4b75Su00Wqy9hwEjbBsA/0BSL1kGavkO0D8MuH0B_LA",
+  "Created": "2026-12-23T19:06:28.1690729Z",
+  "Updated": "2026-12-23T19:06:28.1690729Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "UiPath.Excel.Activities": "3.8.1",
+  "UiPath.OCR.Activities": "4.3.0",
+  "UiPath.System.Activities": "26.12.0",
+  "UiPath.UIAutomation.Activities": "26.10.12"
+}

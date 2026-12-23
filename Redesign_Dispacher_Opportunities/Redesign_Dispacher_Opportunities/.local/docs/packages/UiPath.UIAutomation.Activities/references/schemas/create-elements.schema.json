@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "create-elements.schema.json",
+  "title": "Object Repository elements to create",
+  "description": "A non-empty array with one entry per element to create under the parent screen or element: a target anchorable definition file, a name, or both. An element without a definition file has no target: it only holds other elements and cannot be linked to an activity.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "anyOf": [
+      { "required": ["definitionFilePath"] },
+      { "required": ["name"] }
+    ],
+    "properties": {
+      "definitionFilePath": {
+        "description": "Absolute path of the target anchorable definition file to create the element from, with forward slashes (a backslash is a JSON escape). A relative path resolves against the CLI working directory, not --project-dir. Without name and description, the element takes them from the definition.",
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "name": {
+        "description": "Name of the element; required without definitionFilePath, otherwise used instead of the definition's name.",
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "description": {
+        "description": "Optional description of the element; next to definitionFilePath, used instead of the definition's description.",
+        "type": "string"
+      }
+    }
+  },
+  "examples": [
+    [
+      {
+        "definitionFilePath": "C:/work/username.json"
+      },
+      {
+        "definitionFilePath": "C:/work/password.json",
+        "name": "Password",
+        "description": "The password field"
+      },
+      {
+        "name": "Login Form",
+        "description": "The username and password fields"
+      }
+    ]
+  ]
+}
