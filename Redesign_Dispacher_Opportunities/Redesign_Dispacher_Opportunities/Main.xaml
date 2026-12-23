@@ -108,7 +108,11 @@
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
+<<<<<<< HEAD
   <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1288,650" sap2010:WorkflowViewState.IdRef="Sequence_1">
+=======
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1281,650" sap2010:WorkflowViewState.IdRef="Sequence_1">
+>>>>>>> 7d1520199524fae6469b7c54de5017d4fabafdae
     <Sequence.Variables>
       <Variable x:TypeArguments="sd:DataTable" Name="dtOpportunities" />
       <Variable x:TypeArguments="x:Int32" Name="rowIndex" />
@@ -131,7 +135,11 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
+<<<<<<< HEAD
             <ui:AddQueueItem TimeoutMS="{x:Null}" DisplayName="Add Queue Item" FolderPath="arthurtaouil@icloud.com's workspace" sap:VirtualizedContainerService.HintSize="416,167" sap2010:WorkflowViewState.IdRef="AddQueueItem_1" Priority="Normal" QueueType="Opportunities_Queue" Reference="[&quot;OPP-&quot; + (rowIndex + 1).ToString]">
+=======
+            <ui:AddQueueItem TimeoutMS="{x:Null}" DisplayName="Add Queue Item" FolderPath="arthurtaouil@icloud.com's workspace" sap:VirtualizedContainerService.HintSize="416,167" sap2010:WorkflowViewState.IdRef="AddQueueItem_1" Priority="Normal" QueueType="Opportunities_Queue">
+>>>>>>> 7d1520199524fae6469b7c54de5017d4fabafdae
               <ui:AddQueueItem.ItemInformation>
                 <InArgument x:TypeArguments="x:String" x:Key="Country">[CurrentRow("Country").ToString]</InArgument>
                 <InArgument x:TypeArguments="x:String" x:Key="OpportunityOwner">[CurrentRow("Opportunity Owner").ToString]</InArgument>
